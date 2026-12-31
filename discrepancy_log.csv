@@ -1,0 +1,61 @@
+ISSUE_ID,USUBJID,SITEID,DOMAIN,CHECK_TYPE,SEVERITY,DETAIL,STATUS
+QC-0001,CT-2026-001-SITE-999-999,UNKNOWN,AE,Orphan Record,Critical,AESEQ 185 (ALT Increased) not found in DM,Open
+QC-0002,CT-2026-001-SITE-103-068,SITE-103,AE,Date Inversion,Major,AEENDTC (2026-04-07) < AESTDTC (2026-04-12) for Dizziness,Open
+QC-0003,CT-2026-001-SITE-103-069,SITE-103,AE,Date Inversion,Major,AEENDTC (2026-01-30) < AESTDTC (2026-02-04) for ALT Increased,Open
+QC-0004,CT-2026-001-SITE-101-103,SITE-101,AE,Date Inversion,Major,AEENDTC (2026-03-13) < AESTDTC (2026-03-18) for Dizziness,Open
+QC-0005,CT-2026-001-SITE-101-132,SITE-101,AE,Date Inversion,Major,AEENDTC (2026-03-03) < AESTDTC (2026-03-08) for Dizziness,Open
+QC-0006,CT-2026-001-SITE-105-180,SITE-105,AE,Date Inversion,Major,AEENDTC (2026-03-08) < AESTDTC (2026-03-13) for ALT Increased,Open
+QC-0007,CT-2026-001-SITE-104-196,SITE-104,AE,Date Inversion,Major,AEENDTC (2026-03-23) < AESTDTC (2026-03-28) for Dizziness,Open
+QC-0008,CT-2026-001-SITE-101-006,SITE-101,AE,Missing Safety Field,Critical,"AESEQ 4 (Dizziness): AESER=nan, AESEV=nan",Open
+QC-0009,CT-2026-001-SITE-102-012,SITE-102,AE,Missing Safety Field,Critical,"AESEQ 7 (Rash): AESER=nan, AESEV=SEVERE",Open
+QC-0010,CT-2026-001-SITE-105-022,SITE-105,AE,Missing Safety Field,Critical,"AESEQ 13 (Fatigue): AESER=nan, AESEV=MODERATE",Open
+QC-0011,CT-2026-001-SITE-104-038,SITE-104,AE,Missing Safety Field,Critical,"AESEQ 26 (Rash): AESER=N, AESEV=nan",Open
+QC-0012,CT-2026-001-SITE-105-052,SITE-105,AE,Missing Safety Field,Critical,"AESEQ 36 (Nausea): AESER=nan, AESEV=MILD",Open
+QC-0013,CT-2026-001-SITE-101-087,SITE-101,AE,Missing Safety Field,Critical,"AESEQ 71 (Nausea): AESER=N, AESEV=nan",Open
+QC-0014,CT-2026-001-SITE-104-124,SITE-104,AE,Missing Safety Field,Critical,"AESEQ 109 (Headache): AESER=nan, AESEV=MODERATE",Open
+QC-0015,CT-2026-001-SITE-103-134,SITE-103,AE,Missing Safety Field,Critical,"AESEQ 121 (Rash): AESER=N, AESEV=nan",Open
+QC-0016,CT-2026-001-SITE-104-141,SITE-104,AE,Missing Safety Field,Critical,"AESEQ 138 (Headache): AESER=nan, AESEV=MILD",Open
+QC-0017,CT-2026-001-SITE-103-163,SITE-103,AE,Missing Safety Field,Critical,"AESEQ 157 (Nausea): AESER=nan, AESEV=MODERATE",Open
+QC-0018,CT-2026-001-SITE-102-166,SITE-102,AE,Missing Safety Field,Critical,"AESEQ 161 (Rash): AESER=N, AESEV=nan",Open
+QC-0019,CT-2026-001-SITE-104-174,SITE-104,AE,Missing Safety Field,Critical,"AESEQ 165 (Rash): AESER=nan, AESEV=MILD",Open
+QC-0020,CT-2026-001-SITE-105-060,SITE-105,LB,Lab Outlier (IQR),Major,"ALT=55.71 U/L (Ref max 56.0, Visit 3)",Open
+QC-0021,CT-2026-001-SITE-101-096,SITE-101,LB,Lab Outlier (IQR),Major,"ALT=285.03 U/L (Ref max 56.0, Visit 1)",Open
+QC-0022,CT-2026-001-SITE-105-180,SITE-105,LB,Lab Outlier (IQR),Major,"ALT=293.6 U/L (Ref max 56.0, Visit 3)",Open
+QC-0023,CT-2026-001-SITE-105-005,SITE-105,LB,Lab Outlier (IQR),Major,"AST=217.91 U/L (Ref max 40.0, Visit 1)",Open
+QC-0024,CT-2026-001-SITE-103-027,SITE-103,LB,Lab Outlier (IQR),Major,"AST=38.22 U/L (Ref max 40.0, Visit 1)",Open
+QC-0025,CT-2026-001-SITE-104-028,SITE-104,LB,Lab Outlier (IQR),Major,"AST=209.09 U/L (Ref max 40.0, Visit 3)",Open
+QC-0026,CT-2026-001-SITE-105-067,SITE-105,LB,Lab Outlier (IQR),Major,"AST=39.69 U/L (Ref max 40.0, Visit 1)",Open
+QC-0027,CT-2026-001-SITE-101-087,SITE-101,LB,Lab Outlier (IQR),Major,"AST=157.94 U/L (Ref max 40.0, Visit 1)",Open
+QC-0028,CT-2026-001-SITE-101-103,SITE-101,LB,Lab Outlier (IQR),Major,"AST=206.78 U/L (Ref max 40.0, Visit 1)",Open
+QC-0029,CT-2026-001-SITE-105-125,SITE-105,LB,Lab Outlier (IQR),Major,"AST=38.65 U/L (Ref max 40.0, Visit 3)",Open
+QC-0030,CT-2026-001-SITE-103-159,SITE-103,LB,Lab Outlier (IQR),Major,"AST=204.86 U/L (Ref max 40.0, Visit 3)",Open
+QC-0031,CT-2026-001-SITE-103-160,SITE-103,LB,Lab Outlier (IQR),Major,"AST=185.52 U/L (Ref max 40.0, Visit 2)",Open
+QC-0032,CT-2026-001-SITE-104-187,SITE-104,LB,Lab Outlier (IQR),Major,"AST=156.97 U/L (Ref max 40.0, Visit 3)",Open
+QC-0033,CT-2026-001-SITE-105-191,SITE-105,LB,Lab Outlier (IQR),Major,"AST=167.53 U/L (Ref max 40.0, Visit 1)",Open
+QC-0034,CT-2026-001-SITE-101-006,SITE-101,LB,Lab Outlier (IQR),Major,"HGB=62.09 g/dL (Ref max 17.5, Visit 2)",Open
+QC-0035,CT-2026-001-SITE-101-048,SITE-101,LB,Lab Outlier (IQR),Major,"HGB=87.47 g/dL (Ref max 17.5, Visit 2)",Open
+QC-0036,CT-2026-001-SITE-104-010,SITE-104,LB,Lab Outlier (IQR),Major,"WBC=61.53 10^9/L (Ref max 11.0, Visit 1)",Open
+QC-0037,CT-2026-001-SITE-105-067,SITE-105,LB,Lab Outlier (IQR),Major,"WBC=57.89 10^9/L (Ref max 11.0, Visit 2)",Open
+QC-0038,CT-2026-001-SITE-102-113,SITE-102,LB,Lab Outlier (IQR),Major,"WBC=42.8 10^9/L (Ref max 11.0, Visit 3)",Open
+QC-0039,CT-2026-001-SITE-102-004,SITE-102,VS,Visit Window Deviation,Minor,Visit 2 at Day 25 (expected ~Day 14),Open
+QC-0040,CT-2026-001-SITE-105-011,SITE-105,VS,Visit Window Deviation,Minor,Visit 3 at Day 44 (expected ~Day 28),Open
+QC-0041,CT-2026-001-SITE-104-028,SITE-104,VS,Visit Window Deviation,Minor,Visit 3 at Day 44 (expected ~Day 28),Open
+QC-0042,CT-2026-001-SITE-104-035,SITE-104,VS,Visit Window Deviation,Minor,Visit 2 at Day 30 (expected ~Day 14),Open
+QC-0043,CT-2026-001-SITE-103-058,SITE-103,VS,Visit Window Deviation,Minor,Visit 3 at Day 41 (expected ~Day 28),Open
+QC-0044,CT-2026-001-SITE-101-059,SITE-101,VS,Visit Window Deviation,Minor,Visit 2 at Day 32 (expected ~Day 14),Open
+QC-0045,CT-2026-001-SITE-103-065,SITE-103,VS,Visit Window Deviation,Minor,Visit 2 at Day 25 (expected ~Day 14),Open
+QC-0046,CT-2026-001-SITE-103-068,SITE-103,VS,Visit Window Deviation,Minor,Visit 3 at Day 46 (expected ~Day 28),Open
+QC-0047,CT-2026-001-SITE-103-080,SITE-103,VS,Visit Window Deviation,Minor,Visit 3 at Day 41 (expected ~Day 28),Open
+QC-0048,CT-2026-001-SITE-104-086,SITE-104,VS,Visit Window Deviation,Minor,Visit 3 at Day 42 (expected ~Day 28),Open
+QC-0049,CT-2026-001-SITE-104-101,SITE-104,VS,Visit Window Deviation,Minor,Visit 3 at Day 44 (expected ~Day 28),Open
+QC-0050,CT-2026-001-SITE-101-108,SITE-101,VS,Visit Window Deviation,Minor,Visit 3 at Day 45 (expected ~Day 28),Open
+QC-0051,CT-2026-001-SITE-102-115,SITE-102,VS,Visit Window Deviation,Minor,Visit 3 at Day 44 (expected ~Day 28),Open
+QC-0052,CT-2026-001-SITE-102-142,SITE-102,VS,Visit Window Deviation,Minor,Visit 2 at Day 27 (expected ~Day 14),Open
+QC-0053,CT-2026-001-SITE-103-163,SITE-103,VS,Visit Window Deviation,Minor,Visit 2 at Day 31 (expected ~Day 14),Open
+QC-0054,CT-2026-001-SITE-103-163,SITE-103,VS,Visit Window Deviation,Minor,Visit 3 at Day 40 (expected ~Day 28),Open
+QC-0055,CT-2026-001-SITE-102-169,SITE-102,VS,Visit Window Deviation,Minor,Visit 2 at Day 29 (expected ~Day 14),Open
+QC-0056,CT-2026-001-SITE-101-172,SITE-101,VS,Visit Window Deviation,Minor,Visit 3 at Day 40 (expected ~Day 28),Open
+QC-0057,CT-2026-001-SITE-101-192,SITE-101,VS,Visit Window Deviation,Minor,Visit 2 at Day 26 (expected ~Day 14),Open
+QC-0058,CT-2026-001-SITE-103-199,SITE-103,VS,Visit Window Deviation,Minor,Visit 3 at Day 38 (expected ~Day 28),Open
+QC-0059,CT-2026-001-SITE-105-200,SITE-105,VS,Visit Window Deviation,Minor,Visit 2 at Day 29 (expected ~Day 14),Open
+QC-0060,SITE-LEVEL,SITE-103,AE,Site AE Signal,Critical,AE rate 1.97/subj vs mean 0.95 (Z=1.76),Open
