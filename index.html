@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clinical Trial QC Dashboard — Anurag Patel</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f172a;
+      --accent-soft: #f1f5f9;
+      --critical: #b91c1c;
+      --major: #c2410c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      max-width: 980px;
+      margin: 36px auto;
+      padding: 0 18px;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 28px;
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin: 22px 0;
+    }
+    .kpi {
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      padding: 16px;
+      border-radius: 10px;
+      text-align: center;
+    }
+    .kpi strong {
+      display: block;
+      font-size: 26px;
+      line-height: 1.15;
+    }
+    .kpi.critical strong { color: var(--critical); }
+    .kpi.major strong { color: var(--major); }
+    .preview-wrap {
+      margin-top: 12px;
+    }
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 9px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .btn.secondary {
+      background: #ffffff;
+      color: var(--accent);
+      border: 1px solid var(--border);
+    }
+    footer {
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    code {
+      background: var(--accent-soft);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.92em;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="eyebrow">Portfolio Showcase · GitHub Pages</div>
+    <h1>Clinical Trial Data Anomaly &amp; Signal Detection</h1>
+    <p class="subtitle">
+      SDTM quality control workflow (DM, AE, LB, VS) exporting flagged discrepancies to
+      <code>discrepancy_log.csv</code> and visualizing them in Power BI
+      (<code>clinical_qc_dashboard.pbix</code>).
+    </p>
+
+    <section class="kpis" aria-label="Key Metrics">
+      <div class="kpi"><strong>60</strong>Total Issues</div>
+      <div class="kpi critical"><strong>14</strong>Critical Issues</div>
+      <div class="kpi major"><strong>25</strong>Major Issues</div>
+      <div class="kpi"><strong>60</strong>Open Queries</div>
+    </section>
+
+    <section class="preview-wrap" aria-label="Dashboard Preview">
+      <img src="dashboard/dashboard_preview.png" alt="Clinical Trial QC Power BI Dashboard Preview" />
+    </section>
+
+    <div class="actions">
+      <a class="btn" href="https://github.com/anurag76optimus/clinical-trial-qc" target="_blank" rel="noopener noreferrer">
+        View GitHub Repository
+      </a>
+      <a class="btn secondary" href="data/discrepancy_log.csv" download>
+        Download discrepancy_log.csv
+      </a>
+      <a class="btn secondary" href="dashboard/clinical_qc_dashboard.pbix" download>
+        Download Power BI (.pbix)
+      </a>
+    </div>
+
+    <footer>
+      <span>Repo: <code>anurag76optimus/clinical-trial-qc</code></span>
+      <span>Live URL: <code>https://anurag76optimus.github.io/clinical-trial-qc/</code></span>
+    </footer>
+  </main>
+</body>
+</html>
